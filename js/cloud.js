@@ -90,7 +90,7 @@ async function rebuild(doc, urls, onProgress) {
     makers: doc.makers || '',
     createdAt: doc.createdAt || Date.now(),
     updatedAt: Date.now(),
-    opts: { title: true, ko: true, end: true, ...(doc.opts || {}) },
+    opts: { title: true, ko: false, end: true, ...(doc.opts || {}) },
     music: doc.music ? { blob: blobOf(doc.music), name: doc.music.name, dur: doc.music.dur, vol: doc.music.vol, credit: doc.music.credit } : null,
     scenes: doc.scenes.map(s => ({
       id: s.id,

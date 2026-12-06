@@ -80,7 +80,7 @@ function fixScene(s) {
   return s;
 }
 function newProject() {
-  return { id: uid(), title: '', makers: project ? project.makers : '', createdAt: Date.now(), updatedAt: Date.now(), opts: { title: true, ko: true, end: true }, scenes: [] };
+  return { id: uid(), title: '', makers: project ? project.makers : '', createdAt: Date.now(), updatedAt: Date.now(), opts: { title: true, ko: false, end: true }, scenes: [] };
 }
 async function makeExampleProject() {
   const img = await makeExampleImage();
@@ -100,7 +100,7 @@ async function makeExampleProject() {
   return {
     id: uid(), title: '예시: 강가의 나무집', makers: '곰이 · 난이', createdAt: Date.now(), updatedAt: Date.now(),
     example: true,   // 예시 영상은 서버에 올리지 않는다
-    opts: { title: true, ko: true, end: true },
+    opts: { title: true, ko: false, end: true },
     scenes: [scene]
   };
 }
